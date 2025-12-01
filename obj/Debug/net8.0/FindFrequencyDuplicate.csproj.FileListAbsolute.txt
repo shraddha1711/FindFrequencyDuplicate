@@ -1,0 +1,14 @@
+D:\csharp\FindFrequencyDuplicate\bin\Debug\net8.0\FindFrequencyDuplicate.exe
+D:\csharp\FindFrequencyDuplicate\bin\Debug\net8.0\FindFrequencyDuplicate.deps.json
+D:\csharp\FindFrequencyDuplicate\bin\Debug\net8.0\FindFrequencyDuplicate.runtimeconfig.json
+D:\csharp\FindFrequencyDuplicate\bin\Debug\net8.0\FindFrequencyDuplicate.dll
+D:\csharp\FindFrequencyDuplicate\bin\Debug\net8.0\FindFrequencyDuplicate.pdb
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\FindFrequencyDuplicate.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\FindFrequencyDuplicate.AssemblyInfoInputs.cache
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\FindFrequencyDuplicate.AssemblyInfo.cs
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\FindFrequencyDuplicate.csproj.CoreCompileInputs.cache
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\FindFrequencyDuplicate.dll
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\refint\FindFrequencyDuplicate.dll
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\FindFrequencyDuplicate.pdb
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\FindFrequencyDuplicate.genruntimeconfig.cache
+D:\csharp\FindFrequencyDuplicate\obj\Debug\net8.0\ref\FindFrequencyDuplicate.dll
